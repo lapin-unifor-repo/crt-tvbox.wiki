@@ -1,1 +1,1 @@
-Welcome to the crt-tvbox wiki!
+Este wiki é a documentação do projeto do Centro de Reciclagem Tecnológica da Universidade de Fortaleza na atuação no processo de reuso de aparelhos do tipo TvBox, financiado pela Fundação Citinova e a Universidade de Fortaleza.
