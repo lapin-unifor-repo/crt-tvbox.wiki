@@ -36,3 +36,46 @@ Na perspectiva de uso das unidades como de uso dedicado, um ponto em comum é a 
 
 O sistema Android preconiza monotarefas, e as aplicações podem ser desenvolvidas facilmente por alunos de cursos de graduação e mesmo técnicos. 
 A estratégia para adaptação escolhida é a mesma dos fabricantes dos TvBox: a criação de aplicativos Launcher específicos. Um aplicativo Launcher é um aplicativo que permite que o usuário possa acessar outros aplicativos e áreas administrativas do aparelho. Este aplicativo é o primeiro a ser carregado pelo aparelho. Dessa forma, ao desenvolver um launcher que define o uso, temos assim um direcionamento de qual função o equipamento irá desempenhar. 
+
+# Possíveis Usos e Funções
+## Informação
+### Painel de Informações
+O que é: Usar o TVBox como ambiente de informações tipo painel eletrônico, ligado a televisores. 
+
+Como: Instalando um aplicativo Android tipo launcher que faz o gerenciamento e exibição de vídeos, com apoio de um servidor de mídia. 
+
+O que precisa: Cada TvBox pode ser conectado a um aparelho de TV a ser instalado nos ambientes. Como não pode usar a conectividade WI-FI, o ambiente a ser instalado precisa ter internet cabeada. Os aparelhos irão então exibir vídeos informativos de acordo com a programação definida no servidor de mídia. 
+### Coletor de Dados via Sensores
+O que é: Adaptar TvBoxes para conexão com microcontrolador e sensores para análises de ambiente, como caminhabilidade, risco biológico, conforto térmico e sonoro, automação de ambientes e jardins, estação meteorológica, etc.
+
+Como: Instalando um aplicativo Launcher com conectividade USB Serial e protocolo de comunicação próprio, permitindo que diferentes controladoras e sensores possam ter seus dados lidos e transmitidos para servidores. 
+
+O que precisa: Placas de prototipagem como Arduino podem ser usadas nas TvBoxes, que estarão configuradas para envio dos dados a um determinado servidor. O código do servidor pode ser baixado e instalado em um servidor de controle da instituição.
+### Supercomputador Cluster para Big Data
+O que é: Unir dezenas de TvBox rodando uma versão especial do sistema operacional Linux para que trabalhem em conjunto como um super computador. 
+
+Como: Instalando o sistema operacional Linux Debian para cluster.
+
+O que precisa: Equipe especializada para instalação e uso do sistema.
+## Entretenimento
+### Fliperama Educativo
+O que é: Adaptação dos TvBoxes para máquinas de jogos de temática educacional, instaladas em suportes na forma de fliperamas. Os equipamentos podem então estar disponíveis em locais de espera, como postos de saúde, hospitais, secretarias, subprefeituras e secretarias regionais, atendendo ao público infantojuvenil com entretenimento, e também dando vazão a projetos de desenvolvimento de jogos educativos.
+
+Como: Instalando um aplicativo Android tipo launcher que apresenta os diferentes jogos. 
+O que precisa: O gabinete de fliperama pode ser simplificado, na forma de um móvel de fácil replicação local, dotado de controles simples, e Tv como monitor. Os dispositivos, quando não em uso, poderão exibir vídeos informativos (como do projeto de painel de informações).
+Educação
+### Plataforma de ensino de programação em blocos
+O que é: Transformar os TvBoxes em máquinas Android off-line, através de launcher que permite abrir apenas aplicativos de programação via blocos, para ensino. Esta proposta seria uma forma limitada de um desktop para ensino de programação, mas que permite um foco dos alunos na atividade, não sendo possível abrir navegador de Internet ou instalar outros aplicativos, nem mesmo abrir a área de configuração.
+
+Como: O processo de adaptação consiste somente na instalação dos diversos aplicativos, e a configuração do launcher específico. O launcher permite somente abrir os seguintes aplicativos Android (previamente baixados):
+* ScratchJR: Permite criação de pequenas animações através de algoritmos básicos.
+* Simple Turtle Logo: Ensino de programação funcional através da linguagem LOGO.
+* Code Dominó: Ensino de programação funcional através de linguagem Code Dominó.
+
+O que precisa: Esta configuração necessita de aquisição de mouse, teclado e monitor para cada estação. 
+### Plataforma de visão computacional para robótica
+O que é: Transformar os TVBoxes em máquinas linux off-line, em conjunto com câmera tipo webcam, com capacidade de rodar códigos python de visão computacional para realização de tarefas de robótica. Esta proposta seria indicada para grupos de robótica avançada, onde tarefas precisam ser realizadas analisando imagens. Para isso os TvBoxes são ferramentas de processamento de imagens através de webcams, onde códigos em python podem analisar cores, linhas, textos, marcadores e objetos, além de poder se comunicar com controladoras como Arduino ou ESP que acionam motores, sensores e atuadores, via USB serial. 
+
+Como: O processo de adaptação ocorre com a formatação do TvBox usando Linux Debian específico, sem gerenciador de janelas, acessível e configurável através de terminal SSL.
+
+O que precisa: A aquisição de imagens se dá através de câmeras de vídeo USB (webcams) que em geral tem custo baixo. A plataforma pode então comunicar-se via USB Serial com a plataforma robótica.
