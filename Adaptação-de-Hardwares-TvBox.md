@@ -2,6 +2,8 @@
 Um dos requisitos para o uso das TvBoxes apreendidas é a correta adequação dos aparelhos à legislação corrente. Para isso, faz-se necessário que os equipamentos tenham seus sistemas de rádio Wi-Fi removidos, já que os equipamentos não possuem a homologação da ANATEL para uso. Esta página mostrará as estratégias para diferentes modelos de TvBox.
 # Equipamentos
 ## MXQ PRO 4K
+Tendo em vista a variedade de modelos de placa mãe presentes nessa familia de TVBox, a documentação do processo de remoção do chip wi-fi estará dividida conforme os diferentes modelos encontrados. A imagem abaixo demonstra como identificar corretamente o modelo da placa mãe:
+![image](assets/modelo-placa.png)
 ### Características
 * Android 11
 * ? RAM
@@ -12,3 +14,14 @@ Um dos requisitos para o uso das TvBoxes apreendidas é a correta adequação do
 * Conexão ETHERNET
 * WiFi 2.4/5G
 * Fonte ? Volts
+### Desabilitação do wi-fi
+#### Placa mãe modelo H313-EMCP E R329Q
+Para estes modelos, foram obtidos bons resultados a partir da extração do chip de WI-FI da placa mãe. Para isso, é necessário, inicialmente, localizar o chip correto que é de modelo SV6051P e está localizado próximo ao conector da fonte do TVBox, conforme a imagem abaixo.
+
+![image](assets/wifi-chip-sv6051p.png)
+
+Após a correta localização do chip, será necessário o uso de um soprador térmico para extraí-lo. Nesse passo, é importante que haja atenção com os componentes localizados próximos ao chip, visto que com o calor poderão ser soltos da placa. Além disso, é recomendado o uso de fita isolante térmica para que o calor seja aplicado somente na região desejada.
+
+Ao fim do processo a placa com o chip extraído deverá estar conforme a imagem abaixo.
+
+![image](assets/mqx-pro-no-wifi.png)
