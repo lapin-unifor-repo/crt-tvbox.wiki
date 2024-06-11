@@ -1,0 +1,1 @@
+Esta página visa guiar os Centros de Reciclagem Tecnológicas para a separação de itens uteis para o reuso de equipamentos do tipo TvBox.
