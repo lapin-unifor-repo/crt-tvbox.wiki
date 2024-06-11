@@ -3,7 +3,9 @@ Um dos requisitos para o uso das TvBoxes apreendidas é a correta adequação do
 # Equipamentos
 ## MXQ PRO 4K
 Tendo em vista a variedade de modelos de placa mãe presentes nessa familia de TVBox, a documentação do processo de remoção do chip wi-fi estará dividida conforme os diferentes modelos encontrados. A imagem abaixo demonstra como identificar corretamente o modelo da placa mãe:
-![image](assets/modelo-placa.png)
+
+<img src="assets/modelo-placa.png" alt="Identificação do modelo da placa" width="400"/>
+
 ### Características
 * Android 11
 * ? RAM
