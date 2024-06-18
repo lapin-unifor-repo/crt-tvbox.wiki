@@ -8,17 +8,6 @@ Tendo em vista a variedade de modelos de placa mãe presentes nessa familia de T
   <img src="assets/modelo-placa.png" alt="Identificação do modelo da placa" width="400"/>
 </p>
 
-### Características
-* Android 11
-* ? RAM
-* ? Armazenamento
-* Saída HDMI e cabo
-* 4 portas USB
-* Entrada cartão SD
-* Conexão ETHERNET
-* WiFi 2.4/5G
-* Fonte ? Volts
-
 ### Desabilitação do wi-fi
 #### Placa mãe modelo H313-EMCP E R329Q
 Para estes modelos, foram obtidos bons resultados a partir da extração do chip de WI-FI da placa mãe. Para isso, é necessário, inicialmente, localizar o chip correto que é de modelo SV6051P e está localizado próximo ao conector da fonte do TVBox, conforme a imagem abaixo.
