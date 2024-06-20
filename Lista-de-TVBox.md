@@ -26,11 +26,11 @@
     <img src="assets/LU0GA0-TX2-model.jpeg" alt="LU0GA0 TX2" width="100"/>
     </td>
     <td>LU0GA0 TX2</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
+    <td>ARM Cortex A7</td>
+    <td>ARM Cortex A7</td>
+    <td>2GB</td>
+    <td>15GB</td>
+    <td>Android 7</td>
   </tr>
   <tr>
     <td>
