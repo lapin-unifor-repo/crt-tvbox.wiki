@@ -25,5 +25,5 @@
 
 ### Modelos MXQ-Pro-4k e MX9-5G
 <p align="center">
-  <img src="assets/LU0GA0-TX2_TX9.jpg" alt="Caixa LU0GA0 TX9" width="400"/>
+  <img src="assets/MXQ-Pro-4k_MX9-5G.jpg" alt="Caixa LU0GA0 TX9" width="400"/>
 </p>
