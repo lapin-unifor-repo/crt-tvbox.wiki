@@ -26,3 +26,19 @@
 </p>
 
 
+## 3. Configuração do Ambiente
+- ### Instalação do Linux na TvBox**:
+  - Tutorial passo a passo para instalar uma versão leve do Linux na TvBox.
+  - Configuração inicial do sistema operacional.
+- ### Instalação do OpenCV**:
+  - Passo a passo para instalar o OpenCV no Linux.
+  - Teste da instalação com um script básico de captura de imagem.
+- ### Configuração da Câmera USB**:
+  - Como conectar e configurar a câmera USB na TvBox.
+  - Teste de captura de vídeo para garantir que a câmera está funcionando corretamente.
+
+
+# Ideia de projeto:
+- ##  Robótica com Visão Computacional:
+   - Como utilizar a TvBox para controlar pequenos robôs com visão computacional.
+   - Exemplos como: robôs que seguem linhas, evitam obstáculos, etc.
