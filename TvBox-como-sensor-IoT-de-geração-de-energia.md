@@ -6,7 +6,8 @@ Este documento visa descrever a arquitetura do sistema para o uso dos equipament
 Este piloto será realizado nas dependências do Parque Tecnológico da UNIFOR, utilizando dados de geração de energia do parque de painéis solares da UNIFOR, e com mensuração de dois laboratórios através dos sensores nos quadros. 
 # Arquitetura do sistema
 Dado que o quadro de luz (ou quadro de disjuntores) fica em geral em um ambiente longe do aparelho de TV, faz-se necessário pensar como pode ser a integração entre o sensor de corrente e o aparelho TvBox.
-O sensor em questão adotado seria o Sensor de Corrente Não-Invasivo AC 20A SCT-013, uma peça que pode ser facilmente colocada para medir a amperagem consumida em um circuito residencial ou comercial. Ele é encontrado no mercado com amperagens de 20, 30 e 100A. Como trata-se de um sensor analógico, sem controladora, faz-se necessário algum tipo de aparato eletrônico para alimentar, medir, armazenar e transmitir os dados. 
+O sensor em questão adotado seria o Sensor de Corrente Não-Invasivo AC 20A SCT-013, uma peça que pode ser facilmente colocada para medir a amperagem consumida em um circuito residencial ou comercial. Ele é encontrado no mercado com amperagens de 20, 30 e 100A. Como trata-se de um sensor analógico, sem controladora, faz-se necessário algum tipo de aparato eletrônico para alimentar, medir, armazenar e transmitir os dados.
+ 
 ![Sensor de corrente](https://cdn.awsli.com.br/600x700/468/468162/produto/33048743/0c8fc9814b.jpg)
 ## Alternativas para ligação entre sensor e TvBox
 ### Ligação direta via USB
