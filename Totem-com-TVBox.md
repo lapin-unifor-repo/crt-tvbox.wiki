@@ -41,10 +41,10 @@ Utilizou-se nesse projeto um TVBox modelo MXQ PRO 4K conforme a imagem abaixo.
 Além disso, utilizou-se um monitor e uma extensão com 3 saídas de alimentação.
 
 ### Chapa de MDF
-Será necessário uma chapa de MDF para confeccionar um suporte para o monitor. O arquivo para corte a laser da base para o monitor do modelo utilizado nesse projeto pode ser acessado no link abaixo:
+Será necessário uma chapa de MDF para confeccionar um suporte para o monitor. O arquivo para corte a laser desse suporte pode ser acessado no link abaixo:
 [link]
 
-**OBS:** Caso utilize um monitor incompatível com o modelo disponibilizado, recomenda-se que elabore uma base similar seguindo o modelo do arquivo de corte.
+**OBS:** Caso utilize um monitor incompatível com o modelo disponibilizado, recomenda-se que elabore uma base similar seguindo o mesmo modelo.
 
 
 ## Base do totem
